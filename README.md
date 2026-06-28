@@ -1,3 +1,35 @@
+# 📸 Gallery Project
+
+A responsive image gallery built with **React.js**, **Tailwind CSS**, and **Axios**, powered by the **Picsum Photos API**. The application dynamically fetches and displays images with their respective authors, providing smooth pagination and a clean, modern user interface.
+
+## 🚀 Features
+
+* Fetches images from the Picsum API using Axios
+* Responsive gallery layout with Tailwind CSS
+* Previous & Next pagination
+* Loading indicator while fetching data
+* Modern and clean UI
+* Built using React Hooks (`useState`, `useEffect`)
+
+## 🛠️ Tech Stack
+
+* React.js
+* Tailwind CSS
+* Axios
+* Picsum Photos API
+
+## 📷 API Used
+
+https://picsum.photos/
+
+## 📌 Future Improvements
+
+* Image search functionality
+* Infinite scrolling
+* Image download option
+* Favorites/Bookmarks
+* Image modal with full-size preview
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
